@@ -1,0 +1,18 @@
+{
+  "@context": "https://dhaagam.in/",
+  "@type": "Product",
+  "name": "Dhaagam Goli Soda",
+  "image": "assets/img/logo/golden_logo.jpg",
+  "description": "Dhaagam Goli Soda is a traditional Indian carbonated drink known for its unique bottle design and refreshing taste. It is made with natural ingredients and comes in various flavors, offering a nostalgic experience with a modern twist.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "INR",
+    "price": "30",
+    "availability": "https://dhaagam.in/"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "2000000004"
+  }
+}
